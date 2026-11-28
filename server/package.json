@@ -1,0 +1,11 @@
+{
+  "name": "bidwave-server",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "seed": "RESEED=1 node src/index.js" },
+  "dependencies": {
+    "bcryptjs": "^3.0.0", "cors": "^2.8.5", "dotenv": "^17.0.0", "express": "^5.0.0",
+    "jsonwebtoken": "^9.0.0", "mongoose": "^8.0.0", "socket.io": "^4.8.0"
+  },
+  "optionalDependencies": { "mongodb-memory-server": "^10.0.0" }
+}
