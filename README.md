@@ -2,6 +2,11 @@
 
 A live auction app built with MongoDB, Express, React (Vite) and Node, with Socket.IO (WebSockets). Bids, countdowns, the leading bidder and winners update instantly for everyone, with no page refresh.
 
+![Auction board](screenshots/01-board.png)
+![Auction detail](screenshots/02-auction-detail.png)
+
+Live demo: https://bidwave-k4od.onrender.com (free tier: the first load after 15 minutes idle takes 30 to 60 seconds; data resets when the service restarts).
+
 ## Features
 - Live auction board: every card shows a countdown, the current price and the leader, updating in real time
 - Place bids over WebSockets with instant feedback; "outbid" and "you won" notifications
